@@ -1,0 +1,30 @@
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.hero h1{
+font-size:55px;
+font-weight:bold;
+}
+
+.profile-img{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid white;
+box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+.skill-card{
+transition:0.3s;
+}
+
+.skill-card:hover{
+transform:scale(1.1);
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
